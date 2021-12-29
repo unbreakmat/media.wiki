@@ -19,19 +19,19 @@ secure log in with logging of errors
 * HOME
 Quickinput button only worked on tab keys, wich was a problem on tablets. Added support onclick events
 
-##TO DO
+## TO DO
 * [MAJOR] PRODUCTS AND STOCK
 When you have an item in a previous week that was short and you buy this item in the next week, in history the shortage will 'disapear' as of the stock was high enough. New implementation of current stock and when something is bought is needed. This applies on bought, broken and in_repair
 
 * ORDERPICKING
 When picking the code works "too fast" and the picked item is saved in the database but not shown in the list. Picking another product saves this (but then this product is not shown). Some adaptations on the code need to be done. Also the update of the rotary slider (doughnut) is not yet  shown, this will be fixed with the above fix.
-<br>
+
 * ANALYTICS
 Item per mont/year with full description of when bought, when broken and when in repair (changelog)
-<br>
+
 * HISTORY
 The possibility to make orders in the future (eg like in a week/2 weeks) is not implemented yet
-<br>
+
 ## THE FUTURE
 * PRODUCTS AND SETS
 The possibility of images will be considered
