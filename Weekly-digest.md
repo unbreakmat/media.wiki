@@ -47,4 +47,7 @@ The possibility to lookup archived clients and their ordered products
 * ANALYTICS<br>
 The possibility to look up different years is to be considered
 
+* DATATABLES<br>
+When changing something to the database the datatables remain unresponsive, a new plugin has to be implemented for this
+
 Copyright Matthi 2021
