@@ -12,6 +12,9 @@ The possibility of images will is implemented in products
 * SUBS AND HEADS<br>
 The extra menu item is provided buth no code is written for it yet
 
+* SELLABLE object
+The code now supports the action of marking a product as sellable eg confettishooter, expotapijt. When orderpicking the value goes from the bought amount!
+
 ## TO DO
 * ORDERPICKING<br>
 When picking the code works "too fast" and the picked item is saved in the database but not shown in the list. Picking another product saves this (but then this product is not shown). Some adaptations on the code need to be done. Also the update of the rotary slider (doughnut) is not yet  shown, this will be fixed with the above fix.
