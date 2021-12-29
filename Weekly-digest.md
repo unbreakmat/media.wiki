@@ -15,6 +15,9 @@ The extra menu item is provided buth no code is written for it yet
 * SELLABLE object
 The code now supports the action of marking a product as sellable eg confettishooter, expotapijt. When orderpicking the value goes from the bought amount!
 
+* HISTORY
+It is now possible to get a pdf file from a certain week in the history tab
+
 ## TO DO
 * ORDERPICKING<br>
 When picking the code works "too fast" and the picked item is saved in the database but not shown in the list. Picking another product saves this (but then this product is not shown). Some adaptations on the code need to be done. Also the update of the rotary slider (doughnut) is not yet  shown, this will be fixed with the above fix.
@@ -37,5 +40,10 @@ This will be evaluated if still a needed item, an extra menu item could solve th
 
 * EXTERNAL rent
 The possibility to external rent an item is not yet implemented but is becoming a must
+
+* CLIENTS
+The possibility to lookup archived clients and their ordered products
+
+* 
 
 Copyright Matthi 2021
