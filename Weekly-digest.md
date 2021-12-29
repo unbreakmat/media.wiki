@@ -25,7 +25,7 @@ When picking the code works "too fast" and the picked item is saved in the datab
 * HISTORY<br>
 The possibility to make orders in the future (eg like in a week/2 weeks) is not implemented yet
 
-* TOOLTIPS
+* TOOLTIPS<br>
 On different places tooltips will be provided to give some extra information (eg image, bought, broken, in repair, rented, ...)
 
 ## THE FUTURE
@@ -38,12 +38,13 @@ Password and profile pic cant be changed for this moment, this will be evaluated
 * SUBS AND HEADS<br>
 This will be evaluated if still a needed item, an extra menu item could solve this
 
-* EXTERNAL rent
+* EXTERNAL rent<br>
 The possibility to external rent an item is not yet implemented but is becoming a must
 
-* CLIENTS
+* CLIENTS<br>
 The possibility to lookup archived clients and their ordered products
 
-* 
+* ANALYTICS<br>
+The possibility to look up different years is to be considered
 
 Copyright Matthi 2021
