@@ -1,6 +1,6 @@
 # Changelog Weapons Vault v1.3
 ## Bugfixes
-* HOME
+* HOME<br>
 Shortage showed only current week items that are short. Long term rental (like machteld for example) were not showed. This is fixed in the database
 
 * ANALYTICS
