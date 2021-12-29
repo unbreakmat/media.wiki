@@ -12,10 +12,10 @@ The possibility of images will is implemented in products
 * SUBS AND HEADS<br>
 The extra menu item is provided buth no code is written for it yet
 
-* SELLABLE object
+* SELLABLE object<br>
 The code now supports the action of marking a product as sellable eg confettishooter, expotapijt. When orderpicking the value goes from the bought amount!
 
-* HISTORY
+* HISTORY<br>
 It is now possible to get a pdf file from a certain week in the history tab
 
 ## TO DO
