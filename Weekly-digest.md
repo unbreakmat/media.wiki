@@ -7,13 +7,13 @@ When you have an item in a previous week that was short and you buy this item in
 Item per year with a full description of when bought, when broken, when in repair, how much rented with min max and avg. (changelog). Also a graph is added. 
 
 * PRODUCTS AND SETS<br>
-The possibility of images will is implemented in products
+The possibility of images is implemented in productsn shortage, week, orderpicking and history
 
 * SUBS AND HEADS<br>
 The extra menu item is provided buth no code is written for it yet
 
 * SELLABLE object<br>
-The code now supports the action of marking a product as sellable eg confettishooter, expotapijt. When orderpicking the value goes from the bought amount!
+The code now supports the action of marking a product as sellable eg confettishooter, expotapijt. When orderpicking the value goes from the bought amount(todo)!
 
 * HISTORY<br>
 It is now possible to get a pdf file from a certain week in the history tab
@@ -50,4 +50,11 @@ The possibility to look up different years is to be considered
 * DATATABLES<br>
 When changing something to the database the datatables remain unresponsive, a new plugin has to be implemented for this
 
-Copyright Matthi 2021
+* PINPOINTING SHORTAGE<br>
+The possibility to pinpoint a shortage to an external rental company with analytics
+
+* HISTORY<br>
+The possibility to look up a previous year
+
+
+Copyright Matthi 2022
