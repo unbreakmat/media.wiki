@@ -6,6 +6,8 @@ The possibility to lookup archived clients is now possibile, through history you
 * ANALYTICS<br>
 Sold and broken items did not showed up correctly. This is modified in the database query
 
+* FLIGHTCASE inside ORDERPICKING<br>
+This has been removed as of not necesairy at this moment
 
 ## TO DO
 * ORDERPICKING<br>
