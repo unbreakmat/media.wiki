@@ -1,22 +1,11 @@
 # Changelog Weapons Vault v1.3
 ## Bugfixes and improvements
-* [MAJOR] PRODUCTS AND STOCK<br>
-When you have an item in a previous week that was short and you buy this item in the next week, in history the shortage will 'disapear' as of the stock was high enough. New implementation of current stock and when something is bought is has been implemented. This applies on bought, broken and in_repair
+* CLIENTS<br>
+The possibility to lookup archived clients and their ordered products
 
 * ANALYTICS<br>
-Item per year with a full description of when bought, when broken, when in repair, how much rented with min max and avg. (changelog). Also a graph is added. 
+Sold and broken items did not showed up correctly. This is modified in the database query
 
-* PRODUCTS AND SETS<br>
-The possibility of images is implemented in productsn shortage, week, orderpicking and history
-
-* SUBS AND HEADS<br>
-The extra menu item is provided buth no code is written for it yet
-
-* SELLABLE object<br>
-The code now supports the action of marking a product as sellable eg confettishooter, expotapijt. When orderpicking the value goes from the bought amount(todo)!
-
-* HISTORY<br>
-It is now possible to get a pdf file from a certain week in the history tab
 
 ## TO DO
 * ORDERPICKING<br>
@@ -41,9 +30,6 @@ This will be evaluated if still a needed item, an extra menu item could solve th
 * EXTERNAL rent<br>
 The possibility to external rent an item is not yet implemented but is becoming a must
 
-* CLIENTS<br>
-The possibility to lookup archived clients and their ordered products
-
 * ANALYTICS<br>
 The possibility to look up different years is to be considered
 
@@ -52,9 +38,6 @@ When changing something to the database the datatables remain unresponsive, a ne
 
 * PINPOINTING SHORTAGE<br>
 The possibility to pinpoint a shortage to an external rental company with analytics
-
-* HISTORY<br>
-The possibility to look up a previous year
 
 
 Copyright Matthi 2022
