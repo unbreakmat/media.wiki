@@ -25,6 +25,8 @@ Through the whole website tooltips with images of products are now shown
 * PRODUCTS<br>
 Images where added in the modal pop up 
 
+* WEEK<br>
+When pressed entered when the previous value was equal to the new value no data is written to the database because of the same numbers that are duplicated then. This come sin handy when a zero row is hit entered (by accident)
 
 ## TO DO
 * ORDERPICKING<br>
