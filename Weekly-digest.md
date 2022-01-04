@@ -1,7 +1,7 @@
 # Changelog Weapons Vault v1.3
 ## Bugfixes and improvements
 * CLIENTS<br>
-The possibility to lookup archived clients and their ordered products
+The possibility to lookup archived clients is now possibile, through history you can check the ordered products
 
 * ANALYTICS<br>
 Sold and broken items did not showed up correctly. This is modified in the database query
@@ -38,6 +38,5 @@ When changing something to the database the datatables remain unresponsive, a ne
 
 * PINPOINTING SHORTAGE<br>
 The possibility to pinpoint a shortage to an external rental company with analytics
-
 
 Copyright Matthi 2022
