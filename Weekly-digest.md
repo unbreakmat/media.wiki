@@ -9,6 +9,13 @@ Sold and broken items did not showed up correctly. This is modified in the datab
 * FLIGHTCASE inside ORDERPICKING<br>
 This has been removed as of not necesairy at this moment
 
+* TOOLTIP IMAGES<br>
+Through the whole website tooltips with images of products are now shown
+
+* PRODUCTS<br>
+Images where added in the modal pop up 
+
+
 ## TO DO
 * ORDERPICKING<br>
 When picking the code works "too fast" and the picked item is saved in the database but not shown in the list. Picking another product saves this (but then this product is not shown). Some adaptations on the code need to be done. Also the update of the rotary slider (doughnut) is not yet  shown, this will be fixed with the above fix.
@@ -20,9 +27,6 @@ The possibility to make orders in the future (eg like in a week/2 weeks) is not 
 On different places tooltips will be provided to give some extra information (eg image, bought, broken, in repair, rented, ...)
 
 ## THE FUTURE
-* FLIGHTCASE inside ORDERPICKING<br>
-This will be evaluated if still a needed item
-
 * SETTINGS<br>
 Password and profile pic cant be changed for this moment, this will be evaluated
 
