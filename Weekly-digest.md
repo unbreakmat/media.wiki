@@ -11,7 +11,7 @@ Statistics for each year can now be selected. Even more if you select a fixture 
 changes also!
 
 * ANALYTICS - tooltip<br>
-Tooltips are generated for the yeartotals. When hovering over a total, a detailled popup will display.
+Tooltips are generated for the yeartotals. When hovering over a year total, a detailled popup will display.
 
 * FLIGHTCASE inside ORDERPICKING<br>
 This has been removed as of not necesairy at this moment
@@ -48,8 +48,5 @@ When changing something to the database the datatables remain unresponsive, a ne
 
 * PINPOINTING SHORTAGE<br>
 The possibility to pinpoint a shortage to an external rental company with analytics
-
-* ANALYTICS<br>
-When hovering over the yeartotals a list should be shown (eg sold, bought, broken, in repair)
 
 Copyright Matthi 2022
