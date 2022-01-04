@@ -6,6 +6,9 @@ The possibility to lookup archived clients is now possibile, through history you
 * ANALYTICS<br>
 Sold and broken items did not showed up correctly. This is modified in the database query
 
+* ANALYTICS<br>
+Statistics for each year can now be selected. Even more if you select a fixture in the dropdownlist (eg Wellfit) and you change the year, this data changes also!
+
 * FLIGHTCASE inside ORDERPICKING<br>
 This has been removed as of not necesairy at this moment
 
@@ -35,9 +38,6 @@ This will be evaluated if still a needed item, an extra menu item could solve th
 
 * EXTERNAL rent<br>
 The possibility to external rent an item is not yet implemented but is becoming a must
-
-* ANALYTICS<br>
-The possibility to look up different years is to be considered
 
 * DATATABLES<br>
 When changing something to the database the datatables remain unresponsive, a new plugin has to be implemented for this
