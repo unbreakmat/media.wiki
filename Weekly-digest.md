@@ -3,11 +3,15 @@
 * CLIENTS<br>
 The possibility to lookup archived clients is now possibile, through history you can check the ordered products
 
-* ANALYTICS (1)<br>
-  1. Sold and broken items did not showed up correctly. This is modified in the database query (utilities are left out)
-  2. Statistics for each year can now be selected. Even more if you select a fixture in the dropdownlist (eg Wellfit) and you change the year, this data 
-     changes also!
-  3. Tooltips are generated for the yeartotals. When hovering over a total, a detailled popup will display.
+* ANALYTICS - query<br>
+Sold and broken items did not showed up correctly. This is modified in the database query (utilities are left out)
+ 
+* ANALYTICS - year to item<br>
+Statistics for each year can now be selected. Even more if you select a fixture in the dropdownlist (eg Wellfit) and you change the year, this data 
+changes also!
+
+* ANALYTICS - tooltip<br>
+Tooltips are generated for the yeartotals. When hovering over a total, a detailled popup will display.
 
 * FLIGHTCASE inside ORDERPICKING<br>
 This has been removed as of not necesairy at this moment
