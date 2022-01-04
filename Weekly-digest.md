@@ -45,4 +45,7 @@ When changing something to the database the datatables remain unresponsive, a ne
 * PINPOINTING SHORTAGE<br>
 The possibility to pinpoint a shortage to an external rental company with analytics
 
+* ANALYTICS<br>
+When hovering over the yeartotals a list should be shown (eg sold, bought, broken, in repair)
+
 Copyright Matthi 2022
