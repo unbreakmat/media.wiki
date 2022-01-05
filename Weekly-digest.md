@@ -54,4 +54,7 @@ When changing something to the database the datatables remain unresponsive, a ne
 * PINPOINTING SHORTAGE<br>
 The possibility to pinpoint a shortage to an external rental company with analytics
 
+* CLIENTS<br>
+if a client is deleted the according stock from a sellable object does not change with it (eg the material is still sold)
+
 Copyright Matthi 2022
