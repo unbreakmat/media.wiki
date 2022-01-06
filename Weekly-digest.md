@@ -1,7 +1,7 @@
 # Changelog Weapons Vault v1.3
 ## Bugfixes and improvements
 * CLIENTS<br>
-The possibility to lookup archived clients is now possibile, through history you can check the ordered products
+The possibility to lookup archived clients is now possible, through magnifier you can check the ordered products
 
 * in_repair product<br>
 It is now obligatory to insert a message when an item is set to in repair (eg lamp broken, no haze, ...) in the products tab. In the analytics tab, section stock history of the item, you will find back this message 
