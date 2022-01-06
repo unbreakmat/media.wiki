@@ -1,5 +1,8 @@
 # Changelog Weapons Vault v1.3
 ## Bugfixes and improvements
+* [BUGFIX] [INJECTION]<br>
+The code is adapted to prevent sql or XSS injection by an external partie
+
 * CLIENTS<br>
 The possibility to lookup archived clients is now possible, through magnifier you can check the ordered products
 
